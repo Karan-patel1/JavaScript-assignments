@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Timing Events</title>
+</head>
+<body>
+  <h2>Timing Events</h2>
+  <div id="clock"></div>
+
+  <script>
+   
+    setTimeout(() => {
+      document.body.style.backgroundColor = "lightgreen";
+    }, 5000);
+
+    function updateClock() {
+      let now = new Date();
+      document.getElementById("clock").textContent = now.toLocaleTimeString();
+    }
+    setInterval(updateClock, 1000);
+  </script>
+</body>
+</html>
